@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <form class="form" action="send.php" method="POST">
+        <h2>ОСТАВИТЬ ЗАЯВКУ</h2>
+        <p>Остались дополнительные вопросы?<br>Оставьте заявку — наши менеджеры свяжутся с вами в ближайшее время.</p>
+
+        <input type="text" name="name" placeholder="Имя" required>
+        <input type="tel" name="phone" placeholder="Телефон" required>
+        <input type="email" name="email" placeholder="Электронная почта">
+
+        <select name="class" required>
+    <option value="">Выберите класс</option>
+    <option>1</option><option>2</option><option>3</option>
+    <option>4</option><option>5</option><option>6</option>
+    <option>7</option><option>8</option><option>9</option>
+    <option>10</option><option>11</option>
+  </select>
+
+        <select name="language" required>
+    <option value="">Язык обучения</option>
+    <option>Казахский</option>
+    <option>Русский</option>
+    <option>Англиский</option>
+  </select>
+
+
+        <button type="submit">ОСТАВИТЬ ЗАЯВКУ</button>
+    </form>
+
+</body>
+
+</html>
